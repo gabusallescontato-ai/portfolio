@@ -1,0 +1,4 @@
+Fontes usadas neste site (licença SIL Open Font License 1.1, https://openfontlicense.org/open-font-license-text/):
+
+- Bricolage Grotesque, de Mathieu Triay. https://github.com/atelier-triay/bricolage
+- JetBrains Mono, da JetBrains. https://github.com/JetBrains/JetBrainsMono
